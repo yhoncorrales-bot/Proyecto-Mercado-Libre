@@ -257,6 +257,12 @@ Una vez finalizado el proceso, el WebDriver se cierra correctamente y el program
 
 El archivo Excel generado queda almacenado en la carpeta Output y el registro de la ejecución queda almacenado en la carpeta Logs.
 
+## Repositorio en GitHub
+
+El código fuente de este proyecto se encuentra disponible en el siguiente repositorio:
+
+[Repositorio del proyecto](https://github.com/yhoncorrales-bot/Proyecto-Mercado-Libre.git)
+
 
 
 
